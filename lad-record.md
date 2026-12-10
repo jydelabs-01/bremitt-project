@@ -2,22 +2,7 @@
 
 This document keeps track of the architectural decisions made for the Bremitt project. Each decision is documented in this file in a structured format, allowing for easy reference and understanding of the rationale behind each choice.
 
-## Use Monorepo
-
-`BRR-LADR-001`
-
-### Status
-
-Accepted
-
-### Context
-
-The decision to use a monorepo for the Bremitt project was made to streamline development, improve code sharing, and simplify dependency management. A monorepo allows all the code for the project to be stored in a single repository, making it easier to manage and maintain. This is how we turn the limitation of single repo integration per pod in the Xtern program into a strength.
-
-### Decision
-
-Use a monorepo structure for the Bremitt project, consolidating all code, scripts, libraries, workflows, and services into a single repository.
-
-### Consequences
-
-Using a monorepo structure will improve code sharing and collaboration among team members, as all code will be in one place. It will also simplify dependency management and reduce the complexity of managing multiple repositories. However, it may increase the size of the repository and require more careful handling of code changes to avoid conflicts.
+| ID | Title | Decision | Status | Context | Consequences |
+| --- | --- | --- | --- | --- | --- |
+| `BRR-LADR-001` | Use Monorepo | Use a monorepo structure for the Bremitt project, consolidating all code, scripts, libraries, workflows, and services into a single repository. | Accepted | The decision to use a monorepo for the Bremitt project was made to streamline development, improve code sharing, and simplify dependency management. A monorepo allows all the code for the project to be stored in a single repository, making it easier to manage and maintain. This is how we turn the limitation of single repo integration per pod in the Xtern program into a strength. | Using a monorepo structure will improve code sharing and collaboration among team members, as all code will be in one place. It will also simplify dependency management and reduce the complexity of managing multiple repositories. However, it may increase the size of the repository and require more careful handling of code changes to avoid conflicts. |
+| `BRR-LADR-002` | Environment Selection | `pilot` is the only environment that will be used for the Bremitt project. | Accepted | The decision to select a specific environment for the Bremitt project was made to provide a single pane of glass for the project as a proof of concept. | Using a single environment will simplify the deployment and testing process, allowing for a more focused approach to development. However, it may limit the ability to test in different environments and could lead to challenges if the project needs to scale or adapt to different deployment scenarios in the future. |
